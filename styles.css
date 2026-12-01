@@ -3164,3 +3164,60 @@ button {
 .team-card-body .regular-s {
   color: var(--text-secondary);
 }
+
+/* ==========================================================================
+   Performance Optimizations (GPU Compositing & Safari/WebKit 60fps)
+   ========================================================================== */
+.tattoo-band {
+  contain: layout style paint;
+}
+
+.tattoo-band-bg img {
+  filter: blur(22px) saturate(1.35) brightness(0.56);
+}
+
+html.is-safari .hero-layer-base {
+  filter: brightness(1.06) contrast(1.06);
+  animation: none;
+  transform: scale(1.04) translateZ(0);
+}
+
+html.is-safari .hero-layer-echo,
+html.is-safari .hero-layer-red,
+html.is-safari .hero-layer-cyan {
+  display: none;
+}
+
+html.is-safari .tattoo-band-bg img {
+  filter: blur(12px) saturate(1.25) brightness(0.52);
+  transform: scale(1.18) translateZ(0);
+}
+
+html.is-safari .artist-fullscreen-media {
+  filter: none;
+  transition:
+    opacity 0.75s var(--ease-editorial),
+    transform 0.9s var(--ease-editorial);
+  will-change: opacity, transform;
+}
+
+html.is-safari .artist-fullscreen.is-visible .artist-fullscreen-media {
+  filter: none;
+}
+
+html.is-safari .review-card {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background-color: rgba(20, 20, 20, 0.92);
+}
+
+html.is-safari .site-header.is-scrolled {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  background-color: rgba(10, 10, 10, 0.94);
+}
+
+html.is-safari .team-badge {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
