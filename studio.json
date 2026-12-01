@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "Dhira Tattoo",
+    "tagline": "Estudio de Tatuajes",
+    "city": "Toledo",
+    "neighborhood": "Casco Histórico · Puente de San Martín",
+    "year": "2026"
+  },
+  "seo": {
+    "title": "DHIRA TATTOO — Estudio de Tatuajes en Toledo",
+    "description": "Estudio de tatuajes en Toledo (Calle Uruguay, 4). Especialistas en Acuarela, Color, Blackwork, Grabado y Neotradicional con diseño personalizado."
+  },
+  "contact": {
+    "whatsapp": "34722664068",
+    "phone_display": "+34 722 66 40 68",
+    "instagram_handle": "dhira_tattoo",
+    "instagram_url": "https://www.instagram.com/dhira_tattoo/",
+    "address": "Calle Uruguay, 4 · 45004 Toledo",
+    "schedule": "Martes a Viernes · 11:00 a 19:00 (con cita previa)",
+    "maps_query": "Dhira Tattoo, Calle Uruguay 4, 45004 Toledo, España",
+    "whatsapp_default_msg": "Hola Dhira Tattoo, quiero pedir presupuesto para un tatuaje."
+  },
+  "legal": {
+    "company_name": "Dhira Tattoo Toledo",
+    "legal_address": "Calle Uruguay, 4, 45004 Toledo, España",
+    "health_registry_region": "Castilla-La Mancha",
+    "nif_cif": "",
+    "email": ""
+  },
+  "images": {
+    "hero_desktop": "assets/images/homedesktop.png",
+    "hero_mobile": "assets/images/homemobile.png",
+    "studio_space": "assets/images/studio-space.jpg"
+  },
+  "works_section": {
+    "statement_html": "Color vibrante, <span>trazo expresivo y piezas únicas.</span> Tatuajes de autor pensados <span>para vivir en tu piel.</span>",
+    "items": [
+      {
+        "image": "assets/images/tattoo-04.jpg",
+        "alt": "Tatuaje de cráneo y flores en acuarela rosa, azul y naranja en brazo",
+        "title": "Cráneo y Flores",
+        "category": "acuarela",
+        "artist": "Pablo Ortiz",
+        "style_label": "Acuarela Botánica · Brazo",
+        "year": "2025",
+        "caption": "ACUARELA / PABLO ORTIZ · BRAZO · ROSAS, AZUL Y NARANJA SOBRE SOMBRA SUAVE"
+      },
+      {
+        "image": "assets/images/tattoo-08.jpg",
+        "alt": "Tatuaje inspirado en Magritte con manzana verde y retrato multicolor en pierna",
+        "title": "Homenaje Magritte",
+        "category": "color",
+        "artist": "Pablo Ortiz",
+        "style_label": "Color Artístico · Pierna",
+        "year": "2025",
+        "caption": "COLOR / PABLO ORTIZ · PIERNA · PINCELADAS SURREALISTAS A TODO COLOR"
+      },
+      {
+        "image": "assets/images/tattoo-06.jpg",
+        "alt": "Tatuaje de grulla en tinta sumi-e con sol rojo en gemelo",
+        "title": "Grulla Sumi-e",
+        "category": "sumie",
+        "artist": "SONE",
+        "style_label": "Sumi-e & Brush · Pierna",
+        "year": "2025",
+        "caption": "SUMI-E / SONE · GEMELO · TRAZO CALIGRÁFICO Y SOL CARMESÍ"
+      },
+      {
+        "image": "assets/images/tattoo-05.jpg",
+        "alt": "Tatuaje de globo terráqueo con aguada azul y naranja en brazo",
+        "title": "Globo Sketch",
+        "category": "acuarela",
+        "artist": "Víctor Hungría",
+        "style_label": "Sketch & Acuarela · Brazo",
+        "year": "2025",
+        "caption": "ACUARELA / VÍCTOR HUNGRÍA · BRAZO · TRAZO LIBRE Y MANCHA DE COLOR"
+      },
+      {
+        "image": "assets/images/tattoo-07.jpg",
+        "alt": "Tatuaje de garza estilizada en blackwork y línea sólida en brazo completo",
+        "title": "Garza Blackwork",
+        "category": "blackwork",
+        "artist": "SONE",
+        "style_label": "Blackwork · Brazo completo",
+        "year": "2025",
+        "caption": "BLACKWORK / SONE · BRAZO · PLUMAJE GEOMÉTRICO Y NEGRO SÓLIDO"
+      }
+    ]
+  },
+  "artist": {
+    "role_eyebrow": "Artista Residente",
+    "name": "Pablo Ortiz",
+    "specialty": "Acuarela, Color & Diseño Personalizado",
+    "image": "assets/images/team-pablo.jpg",
+    "alt": "Pablo Ortiz, tatuador en Dhira Tattoo Toledo"
+  },
+  "showcase": {
+    "eyebrow": "Selección del estudio · Sin filtros",
+    "heading": "Piezas en detalle",
+    "items": [
+      {
+        "image": "assets/images/tattoo-02.jpg",
+        "alt": "Tatuaje de lobo en acuarela multicolor con pinceladas negras en antebrazo",
+        "tab_title": "Lobo Brush Color",
+        "tab_subtitle": "Acuarela · Pablo Ortiz",
+        "stage_title": "Lobo en acuarela y pincelada",
+        "desc": "Fusión de pigmentos cálidos y turquesas contenidos por trazos de tinta negra tipo pincel seco, adaptada al movimiento del antebrazo.",
+        "artist": "Pablo Ortiz",
+        "zone": "Antebrazo",
+        "duration": "1 sesión · Color",
+        "style": "Acuarela"
+      },
+      {
+        "image": "assets/images/tattoo-03.jpg",
+        "alt": "Tatuaje de espalda completa estilo grabado con jinete esqueleto y caballo",
+        "tab_title": "Jinete en Grabado",
+        "tab_subtitle": "Blackwork · SONE",
+        "stage_title": "Espalda completa en grabado",
+        "desc": "Composición monumental inspirada en el grabado clásico con sombreado por líneas paralelas, negros profundos y adaptación anatómica.",
+        "artist": "SONE",
+        "zone": "Espalda completa",
+        "duration": "Proyecto multi-sesión",
+        "style": "Blackwork / Grabado"
+      },
+      {
+        "image": "assets/images/tattoo-01.jpg",
+        "alt": "Tatuaje de retrato en acuarela con arcoíris y nubes en hombro",
+        "tab_title": "Retrato Arcoíris",
+        "tab_subtitle": "Acuarela · Pablo Ortiz",
+        "stage_title": "Retrato ilustrativo a todo color",
+        "desc": "Degradados suaves de rojo, naranja, turquesa y magenta con textura pictórica que realza la expresión del rostro sobre el hombro.",
+        "artist": "Pablo Ortiz",
+        "zone": "Hombro y brazo",
+        "duration": "1 sesión · Acuarela",
+        "style": "Acuarela & Color"
+      },
+      {
+        "image": "assets/images/tattoo-09.jpg",
+        "alt": "Tatuaje neotradicional japonés de rata con pincel y rayos en pecho",
+        "tab_title": "Rata Neotradicional",
+        "tab_subtitle": "Neotradicional · Víctor Hungría",
+        "stage_title": "Pieza neotradicional en pecho",
+        "desc": "Línea sólida y saturación limpia en rosas, verdes eléctricos y grises texturizados, integrada con las nubes del brazo.",
+        "artist": "Víctor Hungría",
+        "zone": "Pecho superior",
+        "duration": "1 sesión · Color",
+        "style": "Neotradicional"
+      }
+    ]
+  },
+  "reviews": {
+    "title": "Clientes que confían en nuestro equipo.",
+    "subtitle": "Opiniones reales en Toledo sobre el trato cercano, la interpretación de cada idea y la calidad artística.",
+    "items": [
+      {
+        "quote": "\"Un equipo increíble. Desde que entras, Judith y los chicos te hacen sentir súper cómodo y escuchan exactamente lo que buscas.\"",
+        "detail": "Supieron plasmar mi idea en un diseño único a color y el resultado superó por completo mis expectativas.",
+        "author": "Laura Martín",
+        "initials": "LM",
+        "style": "Acuarela"
+      },
+      {
+        "quote": "\"Me tatué con Pablo una pieza en acuarela y la saturación de los colores curados es espectacular.\"",
+        "detail": "Estudio impecable en pleno Toledo, trato cercano y cero prisas en cada detalle del diseño.",
+        "author": "Javier Morales",
+        "initials": "JM",
+        "style": "Color & Brush"
+      },
+      {
+        "quote": "\"Sone captó al milímetro el estilo grabado que quería para mi espalda. Profesionalidad y talento de diez.\"",
+        "detail": "La gestión de la cita fue rapidísima y las pautas de curación clarísimas desde el primer día.",
+        "author": "Daniel Sánchez",
+        "initials": "DS",
+        "style": "Blackwork"
+      },
+      {
+        "quote": "\"Llevaba tiempo buscando un estudio de confianza en Toledo y en Dhira Tattoo acerté al 100%.\"",
+        "detail": "Víctor y todo el equipo cuidan muchísimo tanto la higiene como el ambiente en cabina. Volveré seguro.",
+        "author": "Elena Ruiz",
+        "initials": "ER",
+        "style": "Neotradicional"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "¿Cómo puedo pedir presupuesto y reservar cita?",
+      "answer": "Escríbenos directamente por WhatsApp (+34 722 66 40 68) contándonos tu idea, zona del cuerpo, tamaño aproximado en centímetros y alguna imagen de referencia. Judith y nuestro equipo te asesorarán y asignarán al artista ideal."
+    },
+    {
+      "question": "¿Cómo funciona la señal para confirmar la cita?",
+      "answer": "Para bloquear día y cabina en el estudio solicitamos una señal previa que se descuenta íntegramente del precio final del tatuaje. Si necesitas reprogramar, avísanos con al menos 48 horas de antelación."
+    },
+    {
+      "question": "¿Qué estilos trabajáis en Dhira Tattoo?",
+      "answer": "Somos especialistas en acuarela, color expresivo, blackwork, grabado, sumi-e, neotradicional y diseños personalizados. Cada pieza se adapta a tu anatomía y a la idea que traigas."
+    },
+    {
+      "question": "¿Cuál es la edad mínima para tatuarse?",
+      "answer": "La edad mínima es de 18 años cumplidos, presentando DNI, NIE o pasaporte en vigor el día de la sesión."
+    },
+    {
+      "question": "¿Dónde está ubicado el estudio en Toledo?",
+      "answer": "Estamos en Calle Uruguay, 4 (45004 Toledo), muy cerca del Puente de San Martín y el Casco Histórico. Atendemos de martes a viernes de 11:00 a 19:00 con cita previa."
+    }
+  ],
+  "triage": {
+    "styles": ["Acuarela & Color", "Blackwork / Grabado", "Neotradicional", "Sumi-e", "Diseño Personalizado", "A consultar"],
+    "slots": [
+      { "label": "Flexible", "value": "Flexible", "default": true },
+      { "label": "Mañana", "value": "Mañana (11:00–14:30)", "default": false },
+      { "label": "Tarde", "value": "Tarde (16:00–19:00)", "default": false }
+    ]
+  }
+}

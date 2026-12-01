@@ -1,0 +1,12 @@
+# Arquivos locais e metadados de sistema
+info.txt
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Ambiente e deploy
+.env
+.env.*
+.vercel
+node_modules/
